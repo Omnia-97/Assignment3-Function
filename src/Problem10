@@ -1,0 +1,25 @@
+/*
+    1. Linear Search:
+       - Best Case: O(1)
+         The element is found at the first position.
+       - Worst Case: O(n)
+         The element is at the last position or not found at all.
+       - Average Case: O(n)
+         On average, half of the array is scanned.
+
+      * Linear search is simple but slow for large arrays.
+       It does NOT require the array to be sorted.
+
+
+    2. Binary Search:
+       - Best Case: O(1)
+         The element is exactly at the middle.
+       - Worst Case: O(log n)
+         The search range is divided by 2 at each step.
+       - Average Case: O(log n)
+
+       * Binary search only works on sorted arrays.
+
+      * Binary search is much faster than linear search,
+       especially for large datasets, but requires the array to be sorted.
+*/
